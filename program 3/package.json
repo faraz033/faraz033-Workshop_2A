@@ -1,0 +1,24 @@
+{
+  "name": "faraz033-workshop_2a",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Day2.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faraz033/faraz033-Workshop_2A.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/faraz033/faraz033-Workshop_2A/issues"
+  },
+  "homepage": "https://github.com/faraz033/faraz033-Workshop_2A#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
